@@ -1,0 +1,83 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "648px",
+      "wideSize": "816px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "paper", "color": "#fcfcfd", "name": "Paper" },
+        { "slug": "ink", "color": "#181a20", "name": "Ink" },
+        { "slug": "muted", "color": "#525a66", "name": "Muted Ink" },
+        { "slug": "pen-red", "color": "#d92d20", "name": "Pen Red" },
+        { "slug": "marker", "color": "#fde047", "name": "Marker Yellow" },
+        { "slug": "sticky", "color": "#fef08a", "name": "Post-it Yellow" }
+      ]
+    },
+    "spacing": {
+      "units": [ "px" ],
+      "spacingSizes": [
+        { "slug": "1u", "size": "24px", "name": "1 Grid Unit (24px)" },
+        { "slug": "2u", "size": "48px", "name": "2 Grid Units (48px)" },
+        { "slug": "3u", "size": "72px", "name": "3 Grid Units (72px)" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "'Newsreader', Georgia, serif",
+          "name": "Newsreader (Body)",
+          "slug": "body"
+        },
+        {
+          "fontFamily": "'Fraunces', Georgia, serif",
+          "name": "Fraunces (Headlines)",
+          "slug": "display"
+        },
+        {
+          "fontFamily": "'Caveat', cursive",
+          "name": "Caveat (Margin Notes)",
+          "slug": "hand"
+        },
+        {
+          "fontFamily": "'JetBrains Mono', monospace",
+          "name": "JetBrains Mono",
+          "slug": "mono"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "mono", "size": "11px", "name": "Meta Mono" },
+        { "slug": "body", "size": "16px", "name": "Grid Body (16px / 24px)" },
+        { "slug": "post-title", "size": "20px", "name": "Post Title (20px / 24px)" },
+        { "slug": "hero", "size": "26px", "name": "Hero Title (26px / 24px)" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--paper)",
+      "text": "var(--wp--preset--color--ink)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)",
+      "fontSize": "16px",
+      "lineHeight": "24px"
+    },
+    "spacing": {
+      "blockGap": "24px"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "lineHeight": "24px",
+          "fontWeight": "800"
+        }
+      }
+    }
+  }
+}

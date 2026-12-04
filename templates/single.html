@@ -1,0 +1,37 @@
+<!-- wp:group {"className":"crixu-notebook-canvas","layout":{"type":"default"}} -->
+<div class="wp-block-group crixu-notebook-canvas">
+	<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+	<!-- wp:group {"tagName":"main","layout":{"type":"default"}} -->
+	<main class="wp-block-group">
+		<div class="crixu-row">
+			<div class="crixu-margin-col">
+				<!-- wp:post-date {"format":"j M Y","className":"crixu-margin-col"} /-->
+			</div>
+			<div class="crixu-content-col">
+				<!-- wp:post-title {"level":1} /-->
+				<!-- wp:post-content {"layout":{"type":"default"}} /-->
+				<div style="margin-top:24px;">
+					<!-- wp:post-terms {"term":"category","className":"crixu-meta"} /-->
+				</div>
+				<div class="crixu-comments-wrap crixu-no-type">
+					<!-- wp:comments -->
+					<div class="wp-block-comments">
+						<!-- wp:comments-title /-->
+						<!-- wp:comment-template -->
+							<!-- wp:comment-author-name /-->
+							<!-- wp:comment-date /-->
+							<!-- wp:comment-content /-->
+						<!-- /wp:comment-template -->
+						<!-- wp:post-comments-form /-->
+					</div>
+					<!-- /wp:comments -->
+				</div>
+			</div>
+		</div>
+	</main>
+	<!-- /wp:group -->
+
+	<!-- wp:template-part {"slug":"footer"} /-->
+</div>
+<!-- /wp:group -->

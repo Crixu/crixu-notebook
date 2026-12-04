@@ -1,0 +1,35 @@
+<!-- wp:group {"className":"crixu-notebook-canvas","layout":{"type":"default"}} -->
+<div class="wp-block-group crixu-notebook-canvas">
+	<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+	<!-- wp:group {"tagName":"main","layout":{"type":"default"}} -->
+	<main class="wp-block-group">
+		<div class="crixu-row">
+			<p class="crixu-margin-col">Archive</p>
+			<div class="crixu-content-col">
+				<h1><mark class="crixu-hl">Prompts of the Day</mark></h1>
+				<p>Every daily question, my answer, and responses from the Fediverse &amp; indie blogs.</p>
+			</div>
+		</div>
+
+		<!-- wp:query {"queryId":3,"query":{"perPage":20,"pages":0,"offset":0,"postType":"potd","inherit":true}} -->
+		<div class="wp-block-query">
+			<!-- wp:post-template -->
+			<div class="crixu-row">
+				<div class="crixu-margin-col">
+					<!-- wp:post-date {"format":"j M Y","className":"crixu-margin-col"} /-->
+				</div>
+				<div class="crixu-content-col is-style-postit">
+					<!-- wp:post-title {"isLink":true,"level":2} /-->
+					<!-- wp:post-excerpt {"moreText":"Answer with your AI →"} /-->
+				</div>
+			</div>
+			<!-- /wp:post-template -->
+		</div>
+		<!-- /wp:query -->
+	</main>
+	<!-- /wp:group -->
+
+	<!-- wp:template-part {"slug":"footer"} /-->
+</div>
+<!-- /wp:group -->
