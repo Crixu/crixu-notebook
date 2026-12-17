@@ -6,7 +6,7 @@ Description: Graph-paper digital notebook Block Theme locked to a strict 24px ba
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.2
-Version: 1.0.6
+Version: 1.0.7
 Text Domain: crixu-notebook
 */
 
@@ -54,7 +54,7 @@ body {
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-/* Full-bleed Karopapier synced to 24px baseline (15px offset puts lines right beneath text baselines) */
+/* Full-bleed Karopapier. Body baselines are at 16px of each 24px row; the line at 17px leaves 1px of air, like handwriting. */
 .crixu-notebook-canvas {
   min-height: 100vh;
   width: 100%;
@@ -65,7 +65,7 @@ body {
     linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
     linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
   background-size: var(--u) var(--u);
-  background-position: 0 15px;
+  background-position: 0 17px;
   background-attachment: local;
   position: relative;
 }
@@ -406,6 +406,6 @@ pre.wp-block-code {
 
 /* Headlines sit 1px above a ruled line. Fraunces sits lower in the 24px box than body text; the offset moves glyphs only, not layout.
    The prompt card is opaque (no lines), so its headline stays. */
-.wp-site-blocks h1:not(.crixu-potd-type) { position: relative; top: -7px; }
-.wp-site-blocks h2:not(.crixu-potd-type) { position: relative; top: -5px; }
-.wp-site-blocks h3.wp-block-heading { position: relative; top: -4px; }
+.wp-site-blocks h1:not(.crixu-potd-type) { position: relative; top: -5px; }
+.wp-site-blocks h2:not(.crixu-potd-type) { position: relative; top: -3px; }
+.wp-site-blocks h3.wp-block-heading { position: relative; top: -2px; }
