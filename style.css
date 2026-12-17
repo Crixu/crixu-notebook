@@ -6,7 +6,7 @@ Description: Graph-paper digital notebook Block Theme locked to a strict 24px ba
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.2
-Version: 1.0.4
+Version: 1.0.5
 Text Domain: crixu-notebook
 */
 
@@ -393,3 +393,13 @@ pre.wp-block-code {
   flex-shrink: 1 !important;
   min-width: 0;
 }
+
+/* Header stays on the 24px grid, also when the navigation wraps. !important beats inline styles in the header part. */
+.crixu-topbar .crixu-row { align-items: start !important; }
+.crixu-topbar .crixu-content-col,
+.crixu-topbar .crixu-content-col > div { align-items: flex-start !important; row-gap: 0 !important; }
+.crixu-topbar .crixu-logo { height: 48px; display: flex; align-items: center; }
+.crixu-topbar .crixu-nav-wrap { row-gap: 0; }
+
+/* Inline code must not stretch a text line past 24px. */
+.wp-site-blocks :not(pre) > code { line-height: 1; }
