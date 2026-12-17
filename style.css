@@ -6,7 +6,7 @@ Description: Graph-paper digital notebook Block Theme locked to a strict 24px ba
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.2
-Version: 1.0.3
+Version: 1.0.4
 Text Domain: crixu-notebook
 */
 
@@ -368,4 +368,28 @@ mark.crixu-hl,
   background: var(--paper-ink);
   color: var(--paper-bg);
   cursor: pointer;
+}
+
+/* Code blocks: framed sheet on the 24px grid, long lines wrap */
+.wp-block-code {
+  padding: 12px 16px;
+  background: color-mix(in srgb, var(--paper-ink) 5%, var(--paper-bg));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--paper-ink) 16%, transparent);
+  border-radius: 6px;
+}
+
+.wp-block-code .cm-scroller,
+pre.wp-block-code {
+  font-size: 14px;
+  line-height: var(--u);
+}
+
+/* !important: the WordPress.com code plugin forces white-space: pre this way */
+.wp-site-blocks .wp-block-code pre,
+.wp-site-blocks pre.wp-block-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere !important;
+  flex-shrink: 1 !important;
+  min-width: 0;
 }
