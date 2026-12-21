@@ -6,7 +6,7 @@ Description: Graph-paper digital notebook Block Theme locked to a strict 24px ba
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.2
-Version: 1.0.9
+Version: 1.0.10
 Text Domain: crixu-notebook
 */
 
@@ -412,3 +412,15 @@ pre.wp-block-code {
 
 /* Smaller fonts have their own baselines; bring them to the same 16px. */
 .wp-block-post-date { position: relative; top: -2px; }
+
+/* Home stream thumbnail beside the post. 120px = 5 grid rows; the 1fr row absorbs the height so text stays on the grid. */
+.crixu-content-col:has(> .crixu-thumb) { display: grid; grid-template-columns: minmax(0, 1fr) 120px; grid-template-rows: auto auto auto 1fr; column-gap: 24px; align-items: start; }
+.crixu-content-col:has(> .crixu-thumb) > * { grid-column: 1; }
+.crixu-content-col > .crixu-thumb { grid-column: 2; grid-row: 1 / -1; width: 120px; height: 120px; margin: 0; }
+.crixu-thumb a { display: block; height: 100%; }
+.wp-site-blocks .crixu-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+
+@media (max-width: 679px) {
+  .crixu-content-col:has(> .crixu-thumb) { grid-template-columns: minmax(0, 1fr) 72px; column-gap: 12px; }
+  .crixu-content-col > .crixu-thumb { width: 72px; height: 72px; }
+}
